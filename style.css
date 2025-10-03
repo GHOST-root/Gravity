@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red; */
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.navbar{
+    margin-top: 40px;
+    width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.link a{
+    text-decoration: none;
+    font-family: SF Pro Display;
+    font-weight: 500;
+    font-size: 20px;
+    color: #303031;
+}
+
+.link a:hover{
+    color: #71A89E;
+}
+
+/* header */
+
+.header{
+    width: 1200px;
+    height: 664px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+}
+
+.text h1{
+    font-family: SF Pro Display;
+    font-weight: 400;
+    color: #22322F;
+    font-size: 48px;
+    width: 551;
+}
+
+.text p{
+    font-family: SF Pro Display;
+    font-weight: 400;
+    color: #22322F;
+    font-size: 24px;
+}
+
+.text button{
+    font-family: SF Pro Display;
+    font-weight: 700;
+    color: #FFFFFF;
+    font-size: 18px;
+    background-color: #71A89E;
+    border: 2px solid #000000;
+    width: 222px;
+    height: 64px;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0px #33333333;
+}
+
+.img img{
+    width: 617;
+    height: 664;
+}
